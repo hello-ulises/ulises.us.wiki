@@ -1,6 +1,6 @@
 ## Adding a Post
 
-**first /** to add a post, click new file
+**first /** to add a post, click `new file`
 
 **second /** name your file in the field that appears under `hello-ulises/ulises.us` – it may not seem editable but you can, promise
 
