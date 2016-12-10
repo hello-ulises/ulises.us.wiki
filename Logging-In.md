@@ -1,8 +1,11 @@
+
 ## GitHub Account
 
 **first** you need a [GitHub account](github.com) which is how we are handling logins/authentication – click the sign up button, to right.
 
 **second** you need to attach your new GitHub account with the ulises.us website files (called a repository) – you can email me (n@nabilk) or actually Nerissa and Kayla have the ability to do it too, just pass along your GitHub account username.
+
+
 
 ## Logging In
 
