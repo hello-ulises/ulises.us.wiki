@@ -12,7 +12,7 @@ options are:
 
 **fourth /** edit your post (which you can go back to by clicking the pencil/pen/stylus/whatnoticon from right sidebar) – text is formatted using Markdown which you can enter into the box or use the little helper icons at the top of the editor
 
-[ **images!** feel free to upload any images using the image icon in the editor menu – note any images wider than 400px will be scaled down ]
+[ **images!** feel free to upload any images using the image icon in the editor menu – note any images wider than 600px will be scaled down ]
 
 [ **emoji!** :pizza: these shortcuts work if you're into that kind of thing :pizza: ]
 
