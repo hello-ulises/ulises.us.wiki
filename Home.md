@@ -1,1 +1,1 @@
-Welcome to the ulises.us wiki!
+> It's real, you can update your own content. Go forth.
