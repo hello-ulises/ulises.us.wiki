@@ -16,7 +16,7 @@ options are:
 
 [ **images!** feel free to upload any images using the image icon in the editor menu – note any images wider than 600px will be scaled down ]
 
-[ **emoji!** :pizza: these shortcuts work if you're into that kind of thing :pizza: ]
+[ **emoji!** :pizza: [these shortcuts](http://www.webpagefx.com/tools/emoji-cheat-sheet/) work if you're into that kind of thing :pizza: ]
 
 **fifth /** save! note that saving is a two step process 
 - click the disk looking icon though the floppy disk signifies nothing in this case.
