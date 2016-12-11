@@ -24,10 +24,10 @@ options are:
 
 ## Testing Out Changes
 
-**first /** to take a peek a unpublished posts to make sure they look okay – go here -> [drafts.ulises.us](drafts.ulises.us)
+**first /** to take a peek a unpublished posts to make sure they look okay – go here -> [http://drafts.ulises.us](drafts.ulises.us)
 
 **second /** login to the pop-up window
 
-**third /** when ready to publish, go back to your post on [prose.io/#hello-ulises/ulises.us](prose.io/#hello-ulises/ulises.us), click on the hexagram looking icon, check the published box, and save ( two steps:`disk` icon then `commit` button)
+**third /** when ready to publish, go back to your post on [prose.io/#hello-ulises/ulises.us](http://prose.io/#hello-ulises/ulises.us), click on the hexagram looking icon, check the published box, and save ( two steps:`disk` icon then `commit` button)
 
 
