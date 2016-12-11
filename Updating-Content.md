@@ -4,7 +4,7 @@
 
 **second /** name your file in the field that appears under `hello-ulises/ulises.us` – it may not seem editable but you can, promise
 
-**third /** set the options for your post by clicking on the i ching hexagram looking icon from the right sidebar menu
+**third /** set the options for your post by clicking on the hexagram looking icon from the right sidebar menu
 options are:
 - **column**: whether a post appears in left or right column on the site
 - **tags**: whether you want to group posts by any tags, this is also where to add the sticky tag if you want a post to appear at the top of a column
@@ -19,7 +19,7 @@ options are:
 - [ **emoji!** :pizza: [these shortcuts](http://www.webpagefx.com/tools/emoji-cheat-sheet/) work if you're into that kind of thing :pizza: ]
 
 **fifth /** save! note that saving is a two step process 
-- click the disk looking icon though the floppy disk signifies nothing in this case.
+- click the 💾 looking icon though the floppy disk signifies nothing in this case.
 - click the  commit button on the pop-up that appears after
 
 ## Testing Out Changes
