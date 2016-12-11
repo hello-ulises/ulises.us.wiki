@@ -12,11 +12,11 @@ options are:
 
 **fourth /** edit your post (which you can go back to by clicking the pencil/pen/stylus/whatnoticon from right sidebar) – text is formatted using Markdown which you can enter into the box or use the little helper icons at the top of the editor
 
-[ **dates!** we're assuming that the first line of any post is going to be a date – that first line is going to appear centered (rather than indented) ]
+- [ **dates!** we're assuming that the first line of any post is going to be a date – that first line is going to appear centered (rather than indented) ]
 
-[ **images!** feel free to upload any images using the image icon in the editor menu – note any images wider than 600px will be scaled down ]
+- [ **images!** feel free to upload any images using the image icon in the editor menu – note any images wider than 600px will be scaled down ]
 
-[ **emoji!** :pizza: [these shortcuts](http://www.webpagefx.com/tools/emoji-cheat-sheet/) work if you're into that kind of thing :pizza: ]
+- [ **emoji!** :pizza: [these shortcuts](http://www.webpagefx.com/tools/emoji-cheat-sheet/) work if you're into that kind of thing :pizza: ]
 
 **fifth /** save! note that saving is a two step process 
 - click the disk looking icon though the floppy disk signifies nothing in this case.
