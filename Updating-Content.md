@@ -12,15 +12,20 @@ options are:
 
 **fourth /** edit your post (which you can go back to by clicking the pencil/pen/stylus/whatnoticon from right sidebar) – text is formatted using Markdown which you can enter into the box or use the little helper icons at the top of the editor
 
-- [ **dates!** we're assuming that the first line of any post is going to be a date – that first line is going to appear centered rather than indented ]
+**fifth /** save! note that saving is a two step process 
+- click the 💾 looking icon though the floppy disk signifies nothing in this case.
+- click the  commit button on the pop-up that appears after
+
+## Post Options
+
+- [ **event date/time!** put date and/or time of an event as you'd like it to appear in the metadata in `event_date` field and it will be formatted as the first line, center aligned ]
+
+- [**predating a post!** if you'd like a post to appear as if it were written earlier than the most current post, change the date field in the metadata (third icon in side menu)]
 
 - [ **images!** feel free to upload any images using the image icon in the editor menu – note any images wider than 600px will be scaled down ]
 
 - [ **emoji!** :pizza: [these shortcuts](http://www.webpagefx.com/tools/emoji-cheat-sheet/) work if you're into that kind of thing :pizza: ]
 
-**fifth /** save! note that saving is a two step process 
-- click the 💾 looking icon though the floppy disk signifies nothing in this case.
-- click the  commit button on the pop-up that appears after
 
 ## Testing Out Changes
 
@@ -28,6 +33,8 @@ options are:
 
 **second /** login to the pop-up window
 
-**third /** when ready to publish, go back to your post on [prose.io/#hello-ulises/ulises.us](http://prose.io/#hello-ulises/ulises.us), click on the hexagram looking icon, check the published box, and save ( two steps:`disk` icon then `commit` button)
+**third /** when ready to publish, go back to your post on [prose.io/#hello-ulises/ulises.us](http://prose.io/#hello-ulises/ulises.us), click on the third icon in the list, check the published box, and save ( two steps:`disk` icon then `commit` button)
+
+## Other issues
 
 
