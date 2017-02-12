@@ -35,6 +35,10 @@ options are:
 
 **third /** when ready to publish, go back to your post on [prose.io/#hello-ulises/ulises.us](http://prose.io/#hello-ulises/ulises.us), click on the third icon in the list, check the published box, and save ( two steps:`disk` icon then `commit` button)
 
+## Updating `info` Section Content
+
+Note that there is a dummy post title **info** that has no categories. Editing this post will edit the content of the info section of the website.
+
 ## Other issues
 
 
